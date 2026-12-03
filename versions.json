@@ -18,18 +18,18 @@
   "6.1": {
     "alpine": "3.24",
     "debian": "trixie",
-    "downloadUrl": "https://www.redmine.org/releases/redmine-6.1.6.tar.gz",
+    "downloadUrl": "https://www.redmine.org/releases/redmine-6.1.7.tar.gz",
     "ruby": {
       "version": "3.4"
     },
-    "sha256": "a09f0541e3ef5579de8be1c21fc9cabbd7625d77ec4dd2ddddc39ad9c2c5a483",
+    "sha256": "607d24bcbcb44665d3423ec214818150a61167c1d4e1a0d2b5ec020d766a85e3",
     "variants": [
       "trixie",
       "bookworm",
       "alpine3.24",
       "alpine3.23"
     ],
-    "version": "6.1.6"
+    "version": "6.1.7"
   },
   "7.0": {
     "alpine": "3.24",

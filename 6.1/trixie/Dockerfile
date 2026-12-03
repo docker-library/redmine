@@ -70,9 +70,9 @@ RUN set -eux; \
 	chown redmine:redmine "$HOME"; \
 	chmod 1777 "$HOME"
 
-ENV REDMINE_VERSION 6.1.6
-ENV REDMINE_DOWNLOAD_URL https://www.redmine.org/releases/redmine-6.1.6.tar.gz
-ENV REDMINE_DOWNLOAD_SHA256 a09f0541e3ef5579de8be1c21fc9cabbd7625d77ec4dd2ddddc39ad9c2c5a483
+ENV REDMINE_VERSION 6.1.7
+ENV REDMINE_DOWNLOAD_URL https://www.redmine.org/releases/redmine-6.1.7.tar.gz
+ENV REDMINE_DOWNLOAD_SHA256 607d24bcbcb44665d3423ec214818150a61167c1d4e1a0d2b5ec020d766a85e3
 ENV RAILS_LOG_TO_STDOUT true
 
 RUN set -eux; \
