@@ -34,17 +34,17 @@
   "7.0": {
     "alpine": "3.24",
     "debian": "trixie",
-    "downloadUrl": "https://www.redmine.org/releases/redmine-7.0.3.tar.gz",
+    "downloadUrl": "https://www.redmine.org/releases/redmine-7.0.4.tar.gz",
     "ruby": {
       "version": "4.0"
     },
-    "sha256": "0b6b24c033341a9d7ad52cfcfa7b1bc913c191c7a604f740d863f16249dd3c15",
+    "sha256": "0dbe5ecee80f68df2719e4c46f8cc956000c158ef609e56cde408eddeee533a5",
     "variants": [
       "trixie",
       "bookworm",
       "alpine3.24",
       "alpine3.23"
     ],
-    "version": "7.0.3"
+    "version": "7.0.4"
   }
 }
