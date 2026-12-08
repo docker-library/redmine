@@ -4,7 +4,7 @@
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
 
-FROM ruby:4.0-alpine3.23
+FROM ruby:3.4-alpine3.25
 
 # explicitly set uid/gid to guarantee that it won't change in the future
 # the values 999:999 are identical to the current user/group id assigned
@@ -67,9 +67,9 @@ RUN set -eux; \
 	chown redmine:redmine "$HOME"; \
 	chmod 1777 "$HOME"
 
-ENV REDMINE_VERSION 7.0.4
-ENV REDMINE_DOWNLOAD_URL https://www.redmine.org/releases/redmine-7.0.4.tar.gz
-ENV REDMINE_DOWNLOAD_SHA256 0dbe5ecee80f68df2719e4c46f8cc956000c158ef609e56cde408eddeee533a5
+ENV REDMINE_VERSION 6.1.7
+ENV REDMINE_DOWNLOAD_URL https://www.redmine.org/releases/redmine-6.1.7.tar.gz
+ENV REDMINE_DOWNLOAD_SHA256 607d24bcbcb44665d3423ec214818150a61167c1d4e1a0d2b5ec020d766a85e3
 ENV RAILS_LOG_TO_STDOUT true
 
 RUN set -eux; \
