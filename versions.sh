@@ -6,8 +6,8 @@ supportedDebianSuites=(
 	bookworm
 )
 supportedAlpineVersions=(
+	3.25
 	3.24
-	3.23
 )
 
 defaultDebianSuite="${supportedDebianSuites[0]}"

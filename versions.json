@@ -1,6 +1,6 @@
 {
   "6.0": {
-    "alpine": "3.24",
+    "alpine": "3.25",
     "debian": "trixie",
     "downloadUrl": "https://www.redmine.org/releases/redmine-6.0.13.tar.gz",
     "ruby": {
@@ -10,13 +10,13 @@
     "variants": [
       "trixie",
       "bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "6.0.13"
   },
   "6.1": {
-    "alpine": "3.24",
+    "alpine": "3.25",
     "debian": "trixie",
     "downloadUrl": "https://www.redmine.org/releases/redmine-6.1.7.tar.gz",
     "ruby": {
@@ -26,13 +26,13 @@
     "variants": [
       "trixie",
       "bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "6.1.7"
   },
   "7.0": {
-    "alpine": "3.24",
+    "alpine": "3.25",
     "debian": "trixie",
     "downloadUrl": "https://www.redmine.org/releases/redmine-7.0.4.tar.gz",
     "ruby": {
@@ -42,8 +42,8 @@
     "variants": [
       "trixie",
       "bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "7.0.4"
   }
